@@ -1,4 +1,4 @@
-# Logic-Package (~700)
+# Logic-Package
 * Linking Frontend/Backend
 * * A: general
 * * B: cluster (NLP-pipeline)
@@ -6,7 +6,7 @@
 * * Updaten & Bestücken (Ober- & Unterkategorien)
 * Styleguide (Master-CSS/SASS?)
 
-# Style-Package (~1000)
+# Style-Package
 * Interface-Design
 * Filter-Styling
 * integrate time-slider
@@ -14,7 +14,7 @@
 * Sparklines ← muss noch geklärt werden
 * (Breakpoints)
 
-# Cluster-Package ()
+# Cluster-Package
 * integrate experimental branch (IKON-projektor)
 * update function (filter)
 * integrate transitions
