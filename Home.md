@@ -12,7 +12,7 @@
 * integrate time-slider
 * Sharing Functionality
 * Sparklines ← muss noch geklärt werden
-* (Breakpoints)
+* (Breakpoints (e.g., responsive))
 
 # Cluster-Package
 * integrate experimental branch (IKON-projektor)
