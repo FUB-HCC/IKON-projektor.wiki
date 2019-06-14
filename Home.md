@@ -1,3 +1,8 @@
+1. Experimental-branch vis reads dump file 
+2. Integrate experimental-branch vis into prototype
+3. Query from backend instead of frontend
+
+
 # Logic-Package
 * Linking Frontend/Backend
 * * A: general
