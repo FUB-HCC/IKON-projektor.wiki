@@ -1,7 +1,14 @@
+First Sprint
+-----------
 1. Experimental-branch vis reads dump file 
 2. Integrate experimental-branch vis into prototype
-3. Query from backend instead of frontend
+3. Query for cluster vis from backend instead of file
+4. Query for project data from backend instead of file
+5. Update function for cluster vis
 
+X. Update filters (categorization of new filters tbd)
+
+***
 
 # Logic-Package
 * Linking Frontend/Backend
