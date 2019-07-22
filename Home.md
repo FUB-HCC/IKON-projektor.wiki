@@ -1,4 +1,4 @@
-First Sprint - done
+First Sprint (2 days) - done
 -----------
 1. Experimental-branch vis reads dump file 
 2. Integrate experimental-branch vis into prototype
@@ -6,7 +6,7 @@ First Sprint - done
 4. Query for project data from backend instead of file (waiting for back-end service)
 5. Update function for cluster vis
 
-Second Sprint
+Second Sprint (3-4 days)
 -----------
 0. Query for cluster vis from backend instead of file (waiting for back-end service)
 0. Query for project data from backend instead of file (waiting for back-end service)
