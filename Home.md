@@ -46,6 +46,6 @@ Second Sprint
 * tbd.
 
 # Random-Package
+* define overlays independent of other components?
 * search
 * menu
-* overlays
