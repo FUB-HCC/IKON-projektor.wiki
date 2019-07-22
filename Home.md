@@ -1,12 +1,18 @@
-First Sprint
+First Sprint - done
 -----------
 1. Experimental-branch vis reads dump file 
 2. Integrate experimental-branch vis into prototype
-3. Query for cluster vis from backend instead of file
-4. Query for project data from backend instead of file
+3. Query for cluster vis from backend instead of file (waiting for back-end service)
+4. Query for project data from backend instead of file (waiting for back-end service)
 5. Update function for cluster vis
 
-X. Update filters (categorization of new filters tbd)
+Second Sprint
+-----------
+0. Query for cluster vis from backend instead of file (waiting for back-end service)
+0. Query for project data from backend instead of file (waiting for back-end service)
+1. Update filters (categorization of new filters from C&J)
+2. Geo-View
+
 
 ***
 
