@@ -22,6 +22,7 @@ Second Sprint (3-4 days)
 * * B: cluster (NLP-pipeline)
 * Filter
 * * Updaten & Bestücken (Ober- & Unterkategorien)
+* Sharing Functionality
 * Styleguide (Master-CSS/SASS?)
 
 # Cluster-Package
@@ -34,7 +35,6 @@ Second Sprint (3-4 days)
 * Interface-Design
 * Filter-Styling
 * integrate time-slider
-* Sharing Functionality
 * Sparklines ← muss noch geklärt werden
 * (Breakpoints (e.g., responsive))
 
