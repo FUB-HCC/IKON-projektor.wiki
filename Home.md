@@ -12,7 +12,8 @@ Second Sprint (until 2 Oct)
 3. Fix time view (line charts)
 4. Implement new interface design
 
-When backend is working:
+When backend is working
+-----------
 0. Query for cluster vis from backend instead of file (waiting for back-end service)
 0. Query for project data from backend instead of file (waiting for back-end service)
 
