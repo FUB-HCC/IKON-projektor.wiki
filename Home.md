@@ -8,7 +8,7 @@ First Sprint (2 days) - done!
 Second Sprint (until 2 Oct)
 -----------
 1. Update filters (categorization of new filters from C&J)
-2. Show real data in cluster view (still from files)
+2. Show real data in cluster view (still from files, not dB query)
 3. Fix time view (line charts)
 4. Implement new interface design
 
