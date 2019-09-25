@@ -1,20 +1,20 @@
-First Sprint (2 days) - done
+First Sprint (2 days) - done!
 -----------
 1. Experimental-branch vis reads dump file 
 2. Integrate experimental-branch vis into prototype
-3. Query for cluster vis from backend instead of file (waiting for back-end service)
-4. Query for project data from backend instead of file (waiting for back-end service)
+3. Implement basic version of geo view
 5. Update function for cluster vis
 
-Second Sprint (3-4 days)
+Second Sprint (until 2 Oct)
 -----------
+1. Update filters (categorization of new filters from C&J)
+2. Show real data in cluster view (still from files)
+3. Fix time view (line charts)
+4. Implement new interface design
+
+When backend is working:
 0. Query for cluster vis from backend instead of file (waiting for back-end service)
 0. Query for project data from backend instead of file (waiting for back-end service)
-1. Update filters (categorization of new filters from C&J)
-2. Geo-View
-
-
-***
 
 # Logic-Package
 * Linking Frontend/Backend
